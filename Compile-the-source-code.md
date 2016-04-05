@@ -18,18 +18,29 @@ To compile these source code, you need
 ### NVMe driver
 - Enter the driver module directory: cd nvme/native/kernel
 - Copy the Makefile from a sample driver to current directory:
-  
-  cp /opt/vmware/your-ddk-version/src/partners/samples/sample-driver-name/Makefile Makefile
+
+    cp /opt/vmware/your-ddk-version/src/partners/samples/sample-driver-name/Makefile Makefile
+
 - Edit "VMKAPIDDK_VERSION" in nvme.sc to match your DDK version
-- make
+   
+    make
+
 - A build directory including the driver vib and other files is generated in the current directory
 
 ### nvme-cli
-- Enter the nvme-cli directory: cd nvme/native/user/nvme-cli
-- make
+- Enter the nvme-cli directory: 
+
+    cd nvme/native/user/nvme-cli
+
+    make
+
 - A build directory including the nvme-cli vib and other files is generated in the current directory
 
 ### esxcli-nvme-plugin
-- Enter the nvme-cli directory: cd nvme/native/user/esxcli-nvme-plugin
-- make
+- Enter the nvme-cli directory: 
+    
+    cd nvme/native/user/esxcli-nvme-plugin
+
+    make
+
 - A build directory including the esxcli plugin vib and other files is generated in the current directory
