@@ -4,7 +4,7 @@ This package includes 4 components suppporting NVM Express for VMware:
 
 1. [VMware native NVM Express driver](https://github.com/vmware/nvme/wiki/Release-note-of-async-driver-nvme-1.2.0.27-4vmw)
 
-2. Sample userworld management tool: nvme-cli
+2. Sample userworld management tool: [nvme-cli](https://github.com/vmware/nvme/wiki/nvme-cli)
 
 3. Plugin of esxcli for managment: [esxcli-nvme-plugin](https://github.com/vmware/nvme/wiki/esxcli-nvme-plugin)
 
