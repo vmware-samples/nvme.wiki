@@ -2,7 +2,7 @@ The source package includes 4 components:
 * NVMe driver
 * nvme-cli
 * esxcli-nvme-plugin
-* nvme-test
+* **NOTE: nvme-test can not be built since latest DDK doesn't provide libraries needed by it.**
 
 ## Work Environment
 
@@ -10,7 +10,6 @@ To compile these source code, you need
 * [VMware Workbench](https://developercenter.vmware.com/group/workbench/vm/3.5)
 * [Native DDK](https://developercenter.vmware.com/group/sdk/60/vmkapiddk) (previously referred to as the VMKAPI DDK)
 * Host Extensions development kit to build esxcli-nvme-plugin or nvme-cli
-* gtest-1.6.0 and boost-1.42.0 to build nvme-test
 
 ## Compile Steps
 
@@ -34,8 +33,3 @@ To compile these source code, you need
 - Enter the nvme-cli directory: cd nvme/native/user/esxcli-nvme-plugin
 - make
 - A build directory including the esxcli plugin vib and other files is generated in the current directory
-
-### nvme-test
-- Enter the nvme-cli directory: cd nvme/native/user/nvme-test
-- make
-- An executable bianry named nvme-test is generated in the current directory
