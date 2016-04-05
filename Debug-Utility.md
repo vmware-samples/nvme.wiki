@@ -1,6 +1,9 @@
 NVMe driver exposes 2 parameters for users to set log and debug level.
 
-1. nvme_log_level
+**nvme_log_level**
+
+***
+
 
 nvme_log_level determines the log level of nvme driver. There are 5 levels:
 
@@ -29,7 +32,10 @@ Each level has its corresponding Marco. See the table below.
 Log message is incremental, which means, when nvme_log_leve is set to 3 (info), message of which log number less than 3 shall be printed,including EPRINT, WPRINT, IPRINT.
 When nvme_log_level is set to 5 (debug), all the logs with EPRINT, WPRINT, IPRINT, VPRINT, DPRINT shall be printed.
 
-2. nvme_dbg
+**nvme_dbg**
+
+***
+
 
 nvme_dbg is a 32 bitmap, used to distinguish different component levels, in order to avoid too many log spewing when log level set to 5 (debug),
 
@@ -62,7 +68,9 @@ The higher 16 bits are used to be switches for driver debug utils in nvme_debug.
     BIT_23: NVME_DEBUG_DUMP_TIMEOUT NvmeDebug_DumpTimeoutInfo
     BIT_24: NVME_DEBUG_DUMP_SMART   NvmeDebug_DumpSmart
 
-Usage:
+**Usage**
+
+***
 
    # vmkload_mod nvme nvme_log_level=5 nvme_dbg=0xf
 
