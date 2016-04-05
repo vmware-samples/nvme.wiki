@@ -1,4 +1,6 @@
 # NVMe Unit Test: nvme-test
+   **NOTE: nvme-test can not be built since latest DDK doesn't provide libraries needed by it.**
+
    The source code of nvme-test is under #nvme/native/user/nvme-test.
    This test binary is the single binary that is used for running unit testing for the
    nvme driver. As part of the infrastructure, the following building blocks are added
