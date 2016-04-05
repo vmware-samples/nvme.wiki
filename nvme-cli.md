@@ -1,0 +1,1 @@
+The management tool nvme-cli is replaced by esxcli nvme plugin. Please refer to [esxcli-nvme-plugin](https://github.com/vmware/nvme/wiki/esxcli-nvme-plugin)
