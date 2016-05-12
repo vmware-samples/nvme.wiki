@@ -12,19 +12,21 @@ This package includes 4 components suppporting NVM Express for VMware:
 
 ## HOW-TO Guides
 
-1. [Compile the source code](https://github.com/vmware/nvme/wiki/Compile-the-source-code)
+1. [Workflow on Github] (https://github.com/vmware/nvme/wiki/Workflow-on-Github)
 
-2. [Install binaries on ESXi](https://github.com/vmware/nvme/wiki/Install-binaries-on-ESXi)
+2. [Compile the source code](https://github.com/vmware/nvme/wiki/Compile-the-source-code)
 
-3. [Debug utility](https://github.com/vmware/nvme/wiki/Debug-Utility)
+3. [Install binaries on ESXi](https://github.com/vmware/nvme/wiki/Install-binaries-on-ESXi)
+
+4. [Debug utility](https://github.com/vmware/nvme/wiki/Debug-Utility)
 
 ## Reference
 
-VMware Develop Center: http://developercenter.vmware.com
+1. VMware Develop Center: http://developercenter.vmware.com
 
-IOVP Program: https://developercenter.vmware.com/web/dp/vmware-ready-programs/iovp
+2. IOVP Program: https://developercenter.vmware.com/web/dp/vmware-ready-programs/iovp
 
-VMKAPI DDK: https://developercenter.vmware.com/group/sdk/60/vmkapiddk
+3. VMKAPI DDK: https://developercenter.vmware.com/group/sdk/60/vmkapiddk
 
-IOVP Certification: https://developercenter.vmware.com/group/iovp/certs/6.0
+4. IOVP Certification: https://developercenter.vmware.com/group/iovp/certs/6.0
 
